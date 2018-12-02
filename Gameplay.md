@@ -16,7 +16,7 @@ Sad indeed, but what makes you think I will let you?
 Again one of these vermin! I can't take this proliferation anymore! Ok, I let you try to cross my overwarm friends, and I may even consider lending you a hand. Sacrifice them into the Pit... if you dare!
 
 //Gameover1
-Own so close from her, that's kinda unlucky!
+Oh! so close from her, that's kinda unlucky!
 //Gameover2
 Coming from so far away only to fail so miserabily
 //Gameover3
